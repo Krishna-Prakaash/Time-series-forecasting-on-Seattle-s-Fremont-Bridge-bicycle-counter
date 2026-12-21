@@ -1,4 +1,3 @@
-# Time-series-forecasting-on-Seattle-s-Fremont-Bridge-bicycle-counter
 # Fremont Bridge Traffic Analysis & Forecasting
 ### Data Science Campus Drive | Task 1 & Task 2
 
