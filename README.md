@@ -1,6 +1,9 @@
 # Fremont Bridge Traffic Analysis & Forecasting
 ### Data Science Campus Drive | Task 1 & Task 2
 
+COLLAB : https://colab.research.google.com/drive/1zpmjvyNL4rN70TlVO9jlLDPVcFa8AKf2?usp=sharing
+
+
 ## Project Overview
 
 This project investigates traffic patterns at Seattle's Fremont Bridge using historical hourly counter data from January 2023 to November 2026.
@@ -16,7 +19,6 @@ The project is divided into two parts:
 
 Rather than treating the dataset as clean and immediately calculating averages, I investigated three issues that could affect the conclusions.
 
-COLLAB : https://colab.research.google.com/drive/1zpmjvyNL4rN70TlVO9jlLDPVcFa8AKf2?usp=sharing
 
 
 ### Key Findings
