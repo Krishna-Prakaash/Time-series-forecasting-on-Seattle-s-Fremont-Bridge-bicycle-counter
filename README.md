@@ -12,10 +12,12 @@ The project is divided into two parts:
 - **Task 1 – Data Insights:** Exploratory analysis, data-quality investigation and interpretation of traffic patterns.
 - **Task 2 – Forecasting:** Seven-day daily crossing forecast, model evaluation and comparison against a seasonal naive baseline.
 
-COLLAB : https://colab.research.google.com/drive/1zpmjvyNL4rN70TlVO9jlLDPVcFa8AKf2?usp=sharing
 ## Task 1: Data Insights
 
 Rather than treating the dataset as clean and immediately calculating averages, I investigated three issues that could affect the conclusions.
+
+COLLAB : https://colab.research.google.com/drive/1zpmjvyNL4rN70TlVO9jlLDPVcFa8AKf2?usp=sharing
+
 
 ### Key Findings
 
